@@ -16,8 +16,8 @@
 * [📘 BP_CheckoutProduct](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 ## AI
-* [📘 BP_CustomerSpawner](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📘 BP_NPC_Customer](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_NPC_Customer](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI#bp_npc_customer)
+* [📘 BP_CustomerSpawner](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI#bp_customerspawner)
 
 ## Data Tables
 * [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
