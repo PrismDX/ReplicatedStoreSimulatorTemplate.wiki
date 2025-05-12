@@ -1,5 +1,65 @@
 # BP_ProductSlot
 
+This blueprint is a shelf slot and is meant to be used multiple times. (Actor tick is disabled by default and gets enabled when needed (Interpolation)).
+
+It uses instanced static mesh so it can support alot of "products" in the shelf also allowing to have many shelves active without unnecessary drawcalls.
+
+I recommend that you create a blueprint that will act as a shelf (static mesh) with 1 or more product slots ( and price tags if you want that )
+
+Max product count in the shelf slot is calculated by the product mesh size (mesh bounds) + the active spacing between products you use, so bigger products = less space and smaller = more.
+
+Simply just scale the actor for more space and it will update accordingly
+
+Products added to a shelf is also assigned random rotation depending on the Rotation range ( Product Info ) to make it more inconsistent with product placement.
+
+#
+
+**Variables:**
+
+- **ProductType (Product Type Enum)**:
+
+	This determines what the allowed product type for the shelf ( *Enum_ProductTypes* ) and is used to see if the product crate product has the same type when adding or removing products from the shelf.
+
+- **bEnableDebug (bool)**: 	
+
+	This enables debug mode which will alow you to see the surface area and bounds used to calculate shelf size as well as debug messages using print string. Instanced static mesh position is also indicated by the white arrow.
+	
+
+
+- **Spring Effect (bool)**: 
+
+	Interpolate product centering instead of instantly placing it at centered position ( determined by mesh size, max count ( determined by mesh size and surface area ) and spacing ) adding a spring like effect to the products when it centers the instanced static mesh.
+
+- **Spring Speed (float)**:
+	
+	This determines how fast the interpolation happens if SpringEffect(bool) is enabled.
+
+-  <s> **Price Tags (Array *BP_PriceTag* reference)**: 
+    
+   This allows you add and select multiple *BP_PriceTag* blueprints from the world using the picker tool to connect it to the product shelf so the product shelf can update the text value in *BP_PriceTag* when the first product is added to the shelf.</s>
+
+- **Use spacing from product (bool)**:
+
+	When enabled, this will use the spacing value that is in the product info of the product you are adding to the shelf. This spacing value will be added between the products in the shelf.
+
+- **Shelf product spacing (Vector2D)**:
+
+	This is the spacing value for X and Y when placing products. This only works when *use spacing from product* is disabled	
+
+- **bUsePriceTag (bool)**: 	
+
+	When enabled a price tag will be added to the product slot displaying the price of the current product.
+	
+- **Pricetag Offset (Transform)**: 	
+ 
+	This is used to position the price tag relative to the product slot as you cant modify child actors directly when used in a blueprint.
+
+- **bResetEmptyShelf (bool)**: 	
+ 
+	Enabled by default. Disable this to manually reset shelf and prevent different products to be added even if the shelf is empty.
+
+***
+
 # MBP_ProductShelf
 
 # BP_ProductCrateShelf
@@ -7,5 +67,23 @@
 # BP_ProductCrateSlot
 
 # BP_ProductCrate
+This blueprint is the product crate that the player is holding which contains product info and product count. This is used to put products in the product shelf aswell as remove them and add it to the product crate.
+
+#
+**Variables:**
+
+- **ProductCount (Integer)**:
+ 
+	This determines how many products inside the product crate.
+- **Product (Product Struct)**: 
+
+	This contains the information from the Product info structure ( [📃 Struct_ProductInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#struct_productinfo) )
+
+- **bUseProductIcon (bool)**: 
+
+	Enable product icon on the product crate, uses icon ( Material instance ) from product info.  See -> ( [📃 Struct_ProductInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#struct_productinfo)  )
+
+***
 
 # BP_PriceTag
+This blueprint is an actor which contains a text component used to display the price of the product in shelf ( currently takes price from the product crate ) Change behaviour in BP_ProductSlot. Position and rotation is controlled in BP_ProductSlot, see Variables.
