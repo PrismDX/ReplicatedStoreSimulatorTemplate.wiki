@@ -1,1 +1,5 @@
-Welcome to the ReplicatedStoreSimulatorTemplate wiki!
+Welcome to the Replicated Store Simulator Template wiki!
+
+## Content
+
+## Features
