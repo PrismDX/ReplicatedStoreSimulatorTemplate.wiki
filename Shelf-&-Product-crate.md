@@ -4,7 +4,7 @@ This blueprint is a shelf slot and is meant to be used multiple times. (Actor ti
 
 It uses instanced static mesh so it can support alot of "products" in the shelf also allowing to have many shelves active without unnecessary drawcalls.
 
-I recommend that you create a blueprint that will act as a shelf (static mesh) with 1 or more product slots ( and price tags if you want that )
+I recommend that you create a blueprint that will act as a shelf (static mesh) with 1 or more product slots ( and price tags if you want that ).  See [📘 MBP_ProductShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#mbp_productshelf)
 
 Max product count in the shelf slot is calculated by the product mesh size (mesh bounds) + the active spacing between products you use, so bigger products = less space and smaller = more.
 
