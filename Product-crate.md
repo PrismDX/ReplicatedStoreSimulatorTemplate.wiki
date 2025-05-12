@@ -1,1 +1,0 @@
-Product crate info coming soon.
