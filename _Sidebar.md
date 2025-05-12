@@ -1,4 +1,4 @@
-# Replicated Store Simulator Template
+# Replicated Store Simulator Template (RSST)
 
 ### Shelf
 * [BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
