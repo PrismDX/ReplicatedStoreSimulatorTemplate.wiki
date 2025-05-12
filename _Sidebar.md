@@ -1,7 +1,7 @@
 # Replicated Store Simulator Template (RSST)
 * [📖 Introduction](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [⚙️ Getting started](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [🔧 Configuration](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [⚙️ Getting started](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/1.-Setup)
+* [🔧 Configuration](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/2.-Configuration)
 
 ## Shelf & Product crate
 * [📘 BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productslot)
@@ -20,7 +20,7 @@
 * [📘 BP_CustomerSpawner](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI#bp_customerspawner)
 
 ## Data Tables
-* [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables#dt_products)
 
 ## Components & Interfaces
 * [📘 BPI_InteractionInterface](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bpi_interactioninterface)
@@ -41,13 +41,13 @@
 * [📑 Enum_ProductTypes](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 ## GameMode & GameState
-* [📘 BP_RSSGameMode](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
-* [📘 BP_RSSGameState](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
+* [📘 BP_RSSGameMode](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Gamemode-&-Gamestate#bp_rssgamemode) 
+* [📘 BP_RSSGameState](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Gamemode-&-Gamestate#bp_rssgamestate) 
 
 ## Misc
-* [📘 BP_DeliveryLocation](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
+* [📘 BP_DeliveryLocation](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Misc#bp_deliverylocation) 
 
 
 
 ## Function libraries
-* [📐 BPFL_RSS](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📐 BPFL_RSS](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Blueprint-Function-Library#bpfl_rss)
