@@ -4,12 +4,12 @@
 * [🔧 Configuration](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 ## Shelf & Product crate
-* [📘 BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📘 MBP_ProductShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📘 BP_ProductCrateShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📘 BP_ProductCrateSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📘 BP_ProductCrate](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📘 BP_PriceTag](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productslot)
+* [📘 MBP_ProductShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#mbp_productshelf)
+* [📘 BP_ProductCrateShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productcrateshelf)
+* [📘 BP_ProductCrateSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productcrateslot)
+* [📘 BP_ProductCrate](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productcrate)
+* [📘 BP_PriceTag](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_pricetag)
 
 ## Checkout
 * [📘 BP_Checkout](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
