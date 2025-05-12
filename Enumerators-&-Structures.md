@@ -1,9 +1,10 @@
 # Struct_BusinessInfo
+***
 # Struct_CartEntry
+***
 # Struct_GlobalSalePrice
+***
 # Struct_ProductInfo
-# Product Info Structure
-# Product Info Structure
 Product info for the products.
 
 **Variables:**
@@ -47,8 +48,15 @@ Product info for the products.
 - **ProductIcon (Material Instance reference)**:
 	
 	This is the icon / material used as product icon.
+
+***
+
 # Struct_ShelfParentInfo
+***
 # Enum_Interaction
+***
 # Enum_NotificationType
+***
 # Enum_ProductNotify
+***
 # Enum_ProductTypes
