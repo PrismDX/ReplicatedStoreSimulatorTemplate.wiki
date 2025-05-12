@@ -98,9 +98,40 @@ Product info for the products.
 	This is used to find the correct product slot efficiently.
 ***
 # Enum_Interaction
+Enumerator for interaction
+
+**Default:**
+* PrimaryInteraction
+* Secondary Interaction
 ***
 # Enum_NotificationType
+Notification types to change the color of the notification UI or display type.
+
+**Default:**
+* Error
+* Success
+* Info
+
 ***
 # Enum_ProductNotify
+Enumerator for error notification when using product crates.
+
+**Default:**
+* No space for product
+* Product not matching
+* Empty product crate
+* Wrong product type
+* Empty shelf
+* Product not stackable
+* Product Crate is full
+
 ***
 # Enum_ProductTypes
+Used to give products a product type.
+
+**Default:**
+* Default
+* Warm
+* Fruit
+* Frozen
+* Cold
