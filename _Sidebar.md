@@ -23,10 +23,10 @@
 * [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 ## Components & Interfaces
-* [📘 BPI_InteractionInterface](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📘 BP_ProductCharacterComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📘 BP_ShelfComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📘 BP_CustomerComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BPI_InteractionInterface](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bpi_interactioninterface)
+* [📘 BP_ProductCharacterComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bp_productcharactercomponent)
+* [📘 BP_ShelfComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bp_shelfcomponent)
+* [📘 BP_CustomerComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bp_customercomponent)
 
 
 ## Structures & Enumerators
