@@ -39,7 +39,6 @@
 * [Enum_NotificationType](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 * [Enum_ProductNotify](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 * [Enum_ProductTypes](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-***
 
 ## GameMode & GameState
 * [BP_RSSGameMode](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
