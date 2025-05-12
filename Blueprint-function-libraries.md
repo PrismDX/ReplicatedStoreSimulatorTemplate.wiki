@@ -1,1 +1,0 @@
-blueprint function library info
