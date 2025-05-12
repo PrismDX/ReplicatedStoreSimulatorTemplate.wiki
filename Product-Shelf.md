@@ -1,1 +1,0 @@
-Product shelf info coming soon.
