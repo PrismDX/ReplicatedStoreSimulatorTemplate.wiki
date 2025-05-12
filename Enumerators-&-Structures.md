@@ -85,6 +85,17 @@ Product info for the products.
 ***
 
 # Struct_ShelfParentInfo
+ This is used to easily track which product are in a shelf when product slot is used as a child.
+
+**Variables:**
+
+- **ProductIndex (Integer)**: 
+
+	This is the product index used with [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables#dt_products)
+
+- **ProductSlot (BP_ProductSlot reference)**: 
+
+	This is used to find the correct product slot efficiently.
 ***
 # Enum_Interaction
 ***
