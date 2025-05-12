@@ -1,15 +1,15 @@
 # Replicated Store Simulator Template (RSST)
 
 ### Shelf
+#
 * [BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 * [MBP_ProductShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 * [BP_ProductCrateShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 * [BP_ProductCrateSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-#
-### Crate
-* [BP_ProductCrate](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
+### Crate
 #
+* [BP_ProductCrate](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 ### Checkout
 * [BP_Checkout](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 * [BP_CheckoutProduct](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
