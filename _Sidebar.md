@@ -1,5 +1,7 @@
 # Replicated Store Simulator Template (RSST)
 * [Introduction](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [Getting started](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [Configuration](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 ## Shelf & Product crate
 * [BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
