@@ -4,50 +4,50 @@
 * [🔧 Configuration](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 ## Shelf & Product crate
-* [BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [MBP_ProductShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [BP_ProductCrateShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [BP_ProductCrateSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [BP_ProductCrate](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [BP_PriceTag](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 MBP_ProductShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_ProductCrateShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_ProductCrateSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_ProductCrate](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_PriceTag](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 ## Checkout
-* [BP_Checkout](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [BP_CheckoutProduct](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_Checkout](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_CheckoutProduct](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 ## AI
-* [BP_CustomerSpawner](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [BP_NPC_Customer](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_CustomerSpawner](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_NPC_Customer](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 ## Data Tables
-* [DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 ## Components & Interfaces
-* [BPI_InteractionInterface](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [BP_ProductCharacterComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [BP_ShelfComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [BP_CustomerComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BPI_InteractionInterface](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_ProductCharacterComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_ShelfComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📘 BP_CustomerComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 
 ## Structures & Enumerators
-* [Struct_BusinessInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
-* [Struct_CartEntry](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [Struct_GlobalSalePrice](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [Struct_ProductInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [Struct_ShelfParentInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [Enum_Interaction](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [Enum_NotificationType](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [Enum_ProductNotify](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [Enum_ProductTypes](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📃 Struct_BusinessInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
+* [📃 Struct_CartEntry](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📃 Struct_GlobalSalePrice](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📃 Struct_ProductInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📃 Struct_ShelfParentInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📑 Enum_Interaction](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📑 Enum_NotificationType](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📑 Enum_ProductNotify](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📑 Enum_ProductTypes](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 ## GameMode & GameState
-* [BP_RSSGameMode](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
-* [BP_RSSGameState](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
+* [📘 BP_RSSGameMode](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
+* [📘 BP_RSSGameState](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
 
 ## Misc
-* [BP_DeliveryLocation](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
+* [📘 BP_DeliveryLocation](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
 
 
 
 ## Function libraries
-* [BPFL_RSS](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📐 BPFL_RSS](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
