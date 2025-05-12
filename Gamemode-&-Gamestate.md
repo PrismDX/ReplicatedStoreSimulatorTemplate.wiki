@@ -1,1 +1,2 @@
-Gamemode / Gamestate info
+# BP_RSSGameMode
+# BP_RSSGameState
