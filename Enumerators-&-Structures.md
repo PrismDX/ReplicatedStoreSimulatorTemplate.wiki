@@ -1,8 +1,41 @@
 # Struct_BusinessInfo
+
+Business information
+
+**Variables:**
+
+- **Name (Text)**: 
+
+	This is the name the business will use.
+
+- **Color (Linear Color)**: 
+
+	This is the color the business will use.
 ***
 # Struct_CartEntry
+ This structure is used when adding products to a cart.
+
+**Variables:**
+
+- **ProductIndex (Integer)**: 
+
+	This is the product index used with [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables#dt_products)
+- **Count (Integer)**: 
+
+	Product count.
+
 ***
 # Struct_GlobalSalePrice
+This is used when changing the global sale price for a product.
+
+**Variables:**
+
+- **ProductIndex (Integer)**: 
+
+	This is the product index used with [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables#dt_products)
+- **Price (float)**: 
+
+	The price of a product.
 ***
 # Struct_ProductInfo
 Product info for the products.
