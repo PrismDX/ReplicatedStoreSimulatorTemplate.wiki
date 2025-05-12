@@ -30,15 +30,15 @@
 
 
 ## Structures & Enumerators
-* [📃 Struct_BusinessInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content) 
-* [📃 Struct_CartEntry](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📃 Struct_GlobalSalePrice](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📃 Struct_ProductInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📃 Struct_ShelfParentInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📑 Enum_Interaction](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📑 Enum_NotificationType](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📑 Enum_ProductNotify](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-* [📑 Enum_ProductTypes](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
+* [📃 Struct_BusinessInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#struct_businessinfo) 
+* [📃 Struct_CartEntry](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#struct_cartentry)
+* [📃 Struct_GlobalSalePrice](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#struct_globalsaleprice)
+* [📃 Struct_ProductInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#struct_productinfo)
+* [📃 Struct_ShelfParentInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#struct_shelfparentinfo)
+* [📑 Enum_Interaction](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#enum_interaction)
+* [📑 Enum_NotificationType](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#enum_notificationtype)
+* [📑 Enum_ProductNotify](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#enum_productnotify)
+* [📑 Enum_ProductTypes](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#enum_producttypes)
 
 ## GameMode & GameState
 * [📘 BP_RSSGameMode](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Gamemode-&-Gamestate#bp_rssgamemode) 
