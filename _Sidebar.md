@@ -1,4 +1,4 @@
-# Blueprints
+# Replicated Store Simulator Template
 
 ### Shelf
 * [BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
