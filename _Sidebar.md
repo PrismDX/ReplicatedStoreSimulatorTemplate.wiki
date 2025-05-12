@@ -1,11 +1,8 @@
 # Replicated Store Simulator Template (RSST)
 
 ## Shelf
-##### Product Shelf
 * [BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 * [MBP_ProductShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-
-##### Product Crate Shelf
 * [BP_ProductCrateShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 * [BP_ProductCrateSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
@@ -21,14 +18,8 @@
 
 
 ## Components
-##### Player Character
 * [BP_ProductCharacterComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-
-##### Shelf
 * [BP_ShelfComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
-
-##### AI
-
 * [BP_CustomerComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 
 
