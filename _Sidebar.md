@@ -2,7 +2,7 @@
 * [📖 Introduction](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki#content)
 * [⚙️ Getting started](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/1.-Setup)
 * [🔧 Configuration](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/2.-Configuration)
-* [❔ FAQ : General](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/2.-Configuration)
+* [❔ FAQ : General](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/FAQ-:-General)
 
 ## Shelf & Product crate
 * [📘 BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productslot)
