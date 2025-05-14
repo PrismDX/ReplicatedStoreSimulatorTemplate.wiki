@@ -18,3 +18,12 @@ This template comes with features that allow the player(s) to run a store or som
 * UI to order product crates and manage your business / products.
 * Multiplayer.
 * More coming soon...
+# Planned features
+`❌ Not started 
+🔧 In progress 
+ ✅ Complete`
+* Business sign ❌    
+* Employee AI ❌
+* Building system ❌
+* Save and load system ❌
+* Upgrade System ❌
