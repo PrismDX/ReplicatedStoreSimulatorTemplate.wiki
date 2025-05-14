@@ -1,1 +1,2 @@
 # DT_Products
+This data table is used for the product information. it uses the product info structure ( [📃 Struct_ProductInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#struct_productinfo) ) to make a list of all the products in your game. This is where you add new products easily.
