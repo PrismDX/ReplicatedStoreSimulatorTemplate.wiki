@@ -87,13 +87,13 @@ This blueprint is the product crate that the player is holding which contains pr
 
 #
 **Variables:**
+- **ProductIndex(Integer)**:
+
+	This determines which product that is inside the product crate. Information is taken from the product data table ( [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables#dt_products) )
 
 - **ProductCount (Integer)**:
  
 	This determines how many products inside the product crate.
-- **Product (Product Struct)**: 
-
-	This contains the information from the Product info structure ( [📃 Struct_ProductInfo](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures#struct_productinfo) )
 
 - **bUseProductIcon (bool)**: 
 
