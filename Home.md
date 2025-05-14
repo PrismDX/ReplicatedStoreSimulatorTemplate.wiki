@@ -1,10 +1,7 @@
 Welcome to the Replicated Store Simulator Template wiki!
 
-<div style="text-align: center; width: 100%, height: 100%">
-
 ![](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/blob/main/wiki/images/Home_1.jpg)
 
-</div>
 
 # About
 
