@@ -1,4 +1,4 @@
-# Links
+# Find / Contact
 > ### [Fab - PrismDX](https://www.fab.com/sellers/PrismDX)
 
 > ### [GitHub - PrismDX](https://github.com/PrismDX)
