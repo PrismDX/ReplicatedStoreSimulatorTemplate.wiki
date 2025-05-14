@@ -12,7 +12,7 @@
 * [📘 BP_ProductCrate](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productcrate)
 * [📘 BP_PriceTag](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_pricetag)
 
-## Checkout
+## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Checkout) Checkout
 * [📘 BP_Checkout](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Checkout#bp_checkout)
 * [📘 BP_CheckoutProduct](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Checkout#bp_checkoutproduct)
 
