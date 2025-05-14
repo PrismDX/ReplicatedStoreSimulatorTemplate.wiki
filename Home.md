@@ -1,5 +1,3 @@
-Welcome to the Replicated Store Simulator Template wiki!
-
 ![](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/blob/main/wiki/images/Home_1.jpg)
 
 
