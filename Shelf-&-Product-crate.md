@@ -61,10 +61,26 @@ Products added to a shelf is also assigned random rotation depending on the Rota
 ***
 
 # MBP_ProductShelf
+ This is a master blueprint used with the shelf component ( [📘 BP_ShelfComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bp_shelfcomponent) ) to make it easier for AI to find the correct shelf containing the correct product. This blueprint also uses the tag "ProductShelf" for the AI to be able to find the shelves and interact with it.
+
+***
 
 # BP_ProductCrateShelf
+  This is just a blueprint containing multiple product crate slots ( [📘 BP_ProductCrateSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productcrateslot) ) to make a shelf for the product crates.
+
+***
 
 # BP_ProductCrateSlot
+  This is a product crate slot blueprint used to place a product crate in a shelf.
+
+#
+**Variables:**
+
+- **ProductCrate (BP_ProductCrate reference)**:
+ 
+	Product crate reference get stored when product slot is occupied.
+
+***
 
 # BP_ProductCrate
 This blueprint is the product crate that the player is holding which contains product info and product count. This is used to put products in the product shelf aswell as remove them and add it to the product crate.
