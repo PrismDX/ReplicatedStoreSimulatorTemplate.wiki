@@ -22,8 +22,8 @@ This template comes with features that allow the player(s) to run a store or som
 `❌ Not started 
 🔧 In progress 
  ✅ Complete`
-* Business sign ❌    
+* Business sign ✅    
 * Employee AI ❌
 * Building system ❌
-* Save and load system ❌
-* Upgrade System ❌
+* Save and load system 🔧
+* Upgrade System 🔧
