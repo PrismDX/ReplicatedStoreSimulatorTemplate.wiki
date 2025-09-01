@@ -52,4 +52,4 @@
 
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Blueprint-Function-Library) Function libraries
 * [📐 BPFL_RSS](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Blueprint-Function-Libraries#bpfl_rss)
-* [📐 BPFL_Notification](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Blueprint-Function-Libraries#bpfl_rss)
+* [📐 BPFL_Notification](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Blueprint-Function-Libraries#BPFL_Notification)
