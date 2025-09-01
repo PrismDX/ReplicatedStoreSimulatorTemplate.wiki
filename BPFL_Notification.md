@@ -1,0 +1,1 @@
+This function library contains functions that are used for notifications to be able to easily call it from anywhere.
