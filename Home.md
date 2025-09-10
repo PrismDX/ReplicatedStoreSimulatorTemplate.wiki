@@ -27,3 +27,4 @@ This template comes with features that allow the player(s) to run a store or som
 * Building system ✅
 * Save and load system 🔧 ∼ 70%
 * Upgrade System 🔧
+* Easy configuration system 🔧
