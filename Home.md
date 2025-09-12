@@ -17,6 +17,9 @@ This template comes with features that allow the player(s) to run a store or som
 * AI Customers.
 * UI to order product crates and manage your business / products.
 * Multiplayer.
+* Build your own store with the included build system.
+* Save system to make saving your store easy.
+* Easy configuration using data assets.
 * More coming soon...
 # Planned features
 `❌ Not started 
