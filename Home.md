@@ -28,3 +28,7 @@ This template comes with features that allow the player(s) to run a store or som
 * Save and load system ✅
 * Upgrade System ❌
 * Easy configuration system 🔧
+
+# Early release on Fab
+Soon
+
