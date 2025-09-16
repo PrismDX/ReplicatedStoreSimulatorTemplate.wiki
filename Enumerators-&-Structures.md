@@ -84,6 +84,46 @@ Product info for the products.
 
 ***
 
+# Struct_PlaceableObject
+ This is used to give a buildable object information.
+
+**Variables:**
+
+- **ObjectName(Text)**: 
+
+	This is displayed in the build menu.
+
+- **Actor class(Actor Class reference)**: 
+
+	This is the actor you are placing when building.
+
+- **Category(Enum Object category)**: 
+
+	This gives it a category to sort after.
+
+- **Price(float)**: 
+
+	This is the build cost.
+
+- **Thumbnail(Texture 2D)**: 
+
+	This is a image which is displayed in the build menu
+
+- **BuildMesh(Static mesh)**: 
+
+	This is displayed mesh when placing the object, Also used for collision detection.
+
+
+- **RestrictionTags(Name Array)**: 
+
+	This is used to give the build object tags it can be built on. E.g. If the surface you are aiming at has one of the tags in this array, you will be able to place the object.
+
+- **SurfaceTags(Name Array)**: 
+
+	This is used to add tags to the build object that will let you place other objects on top of it, if it has that restrictionTag.
+
+***
+
 # Struct_ShelfParentInfo
  This is used to easily track which product are in a shelf when product slot is used as a child.
 
