@@ -1,0 +1,1 @@
+This system will allow you to build your own store by placing product shelves and checkouts, aswell as decorations!
