@@ -22,6 +22,7 @@
 
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables) Data Tables
 * [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables#dt_products)
+* [📝 DT_BuildSystem](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables#dt_buildsystem)
 
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces) Components & Interfaces
 * [📘 BPI_InteractionInterface](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bpi_interactioninterface)
