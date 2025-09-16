@@ -48,6 +48,7 @@
 
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Misc) Misc
 * [📘 BP_DeliveryLocation](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Misc#bp_deliverylocation) 
+* [📘 MBP_Dumpster](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Misc#mbp_dumpster) 
 
 
 
