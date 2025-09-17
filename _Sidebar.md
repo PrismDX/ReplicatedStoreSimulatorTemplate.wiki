@@ -12,6 +12,11 @@
 * [📘 BP_ProductCrate](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productcrate)
 * [📘 BP_PriceTag](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_pricetag)
 
+## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Build-system) BuildSystem
+* [📖 General](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Build-system#general)
+* [📖 Build zones](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Build-system#build-zones)
+
+
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Checkout) Checkout
 * [📘 BP_Checkout](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Checkout#bp_checkout)
 * [📘 BP_CheckoutProduct](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Checkout#bp_checkoutproduct)
