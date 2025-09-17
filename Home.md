@@ -30,7 +30,7 @@ This template comes with features that allow the player(s) to run a store or som
 * Building system ✅
 * Save and load system ✅
 * Upgrade System ❌
-* Easy configuration system where everything is configurable at 1 place 🔧
+* Easy configuration system where everything is configurable at 1 place 🔧 ~ 30%
 
 # Early release on Fab
 Soon
