@@ -15,6 +15,7 @@
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Build-system) Build System
 * [📖 General](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Build-system#general)
 * [📖 Build zones](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Build-system#build-zones)
+* [📖 Decoration Actor](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Build-system#decoration-actor)
 
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Save-System) Save System
 * [📖 How to use](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Save-System#how-to-use)
