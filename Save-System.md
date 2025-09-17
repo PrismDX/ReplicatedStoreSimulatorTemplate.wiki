@@ -1,1 +1,2 @@
- more info soon!
+# How to use
+Implement the BPI_SaveLoad interface to any actor or anthing that is not spawned during runtime to save variables and load them from the interface functions. If you need to save something that is spawned during runtime you'll have to have a way to spawn them in a different way, e.g Gamemode as done with the buildsystem.
