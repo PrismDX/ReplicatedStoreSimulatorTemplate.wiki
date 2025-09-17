@@ -16,6 +16,8 @@
 * [📖 General](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Build-system#general)
 * [📖 Build zones](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Build-system#build-zones)
 
+## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Save-System) Save System
+* [📖 How to use](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Save-System#how-to-use)
 
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Checkout) Checkout
 * [📘 BP_Checkout](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Checkout#bp_checkout)
