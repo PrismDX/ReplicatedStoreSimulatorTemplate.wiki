@@ -27,6 +27,7 @@ This template comes with features that allow the player(s) to run a store or som
  ✅ Complete`
 * Business sign ✅    
 * Employee AI ❌
+* Checkout Payment methods ❌
 * Building system ✅
 * Save and load system ✅
 * Upgrade System ❌
