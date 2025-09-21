@@ -37,6 +37,7 @@ This template comes with features that allow the player(s) to run a store or som
 * Checkout Payment methods ❌
 * Upgrade System ❌
 * Store statistics❌
+* AI Improvement❌
 
 # Early release on Fab
 
