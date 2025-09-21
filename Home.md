@@ -36,9 +36,9 @@ This template comes with features that allow the player(s) to run a store or som
 * Employee AI ❌
 * Checkout Payment methods ❌
 * Upgrade System ❌
-* Store statistics❌
-* AI Improvement❌
-
+* Store statistics ❌
+* AI Improvements ❌
+* More components for easier setup ❌
 # Early release on Fab
 
 [🔗 Replicated Store Simulator template](https://www.fab.com/listings/851c85af-88f8-4a8f-9ef0-88ceb4021bfc)
