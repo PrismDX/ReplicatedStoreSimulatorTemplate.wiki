@@ -21,7 +21,8 @@ This template comes with features that allow the player(s) to run a store or som
 * Save system to make saving your store easy.
 * Easy configuration using data assets.
 * More coming soon...
-# Planned features
+
+# Roadmap
 `❌ Not started 
 🔧 In progress 
  ✅ Complete`
