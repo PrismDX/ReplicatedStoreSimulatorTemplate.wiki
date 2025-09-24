@@ -29,6 +29,7 @@ This template comes with features that allow the player(s) to run a store or som
 * Business sign ✅    
 * Building system ✅
 * Save and load system ✅
+* More components for easier setup ✅
 <br>
 
 * Easy configuration system where everything is configurable at 1 place 🔧 ~ 50%
@@ -39,7 +40,6 @@ This template comes with features that allow the player(s) to run a store or som
 * Upgrade System ❌
 * Store statistics ❌
 * AI Improvements ❌
-* More components for easier setup 🔧
 # Early release on Fab
 
 [🔗 Replicated Store Simulator template](https://www.fab.com/listings/851c85af-88f8-4a8f-9ef0-88ceb4021bfc)
