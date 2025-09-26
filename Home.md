@@ -42,7 +42,13 @@ This template comes with features that allow the player(s) to run a store or som
 * Store statistics ❌
 * AI Improvements ❌
 * Load game UI❌
-# Early release on Fab
 
+# Updates 
+`v0.6` - 26. September 2025
+
+`v0.5` - 18. September 2025
+
+# Fab
 [🔗 Replicated Store Simulator template](https://www.fab.com/listings/851c85af-88f8-4a8f-9ef0-88ceb4021bfc)
+
 
