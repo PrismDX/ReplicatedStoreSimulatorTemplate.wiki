@@ -41,7 +41,9 @@ This template comes with features that allow the player(s) to run a store or som
 * Upgrade System ❌
 * Store statistics ❌
 * AI Improvements ❌
-* Load game UI❌
+* Load game UI ❌
+* Animations ❌
+
 
 # Updates 
 `v0.6` - 26. September 2025
