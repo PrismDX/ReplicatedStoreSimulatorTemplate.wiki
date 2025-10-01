@@ -30,7 +30,7 @@ This template comes with features that allow the player(s) to run a store or som
 * Building system ✅
 * Save and load system ✅
 * More components for easier setup ✅
-* Added third person template character to AI and Players ✅
+* Added third person template character to AI and Players ✅ - `next update`
 <br>
 
 * Easy configuration system where everything is configurable at 1 place 🔧 ~ 50%
