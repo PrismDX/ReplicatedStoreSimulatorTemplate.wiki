@@ -30,7 +30,7 @@ This template comes with features that allow the player(s) to run a store or som
 * Building system ✅
 * Save and load system ✅
 * More components for easier setup ✅
-* Added third person template character to AI and Players ✅ - `next update`
+* Added third person template character to AI and Players ✅
 <br>
 
 * Easy configuration system where everything is configurable at 1 place 🔧 ~ 50%
@@ -48,6 +48,8 @@ This template comes with features that allow the player(s) to run a store or som
 
 
 # Updates 
+`v0.65` - 01. October 2025
+
 `v0.6` - 26. September 2025
 
 `v0.5` - 18. September 2025
