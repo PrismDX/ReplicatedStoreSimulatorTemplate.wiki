@@ -34,7 +34,7 @@ This template comes with features that allow the player(s) to run a store or som
 <br>
 
 * Easy configuration system where everything is configurable at 1 place 🔧 ~ 50%
-* Checkout Payment methods 🔧
+* Checkout Payment methods 🔧 ~ 70%
 * AI Improvements 🔧
 
 
