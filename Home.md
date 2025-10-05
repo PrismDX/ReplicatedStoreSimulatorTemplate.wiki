@@ -47,12 +47,13 @@ This template comes with features that allow the player(s) to run a store or som
 * Animations ❌
 
 # Next update
+### `v0.7`
 
 *  Checkout cash and card payment method
 
 *  Improvements and bugfixes to customer behavior tree.
 
-# Updates 
+# Update history
 `v0.65` - 01. October 2025
 
 `v0.6` - 26. September 2025
