@@ -11,6 +11,7 @@ This template comes with features that allow the player(s) to run a store or som
 * Shelves for products and product crates.
 * Checkout.
 * Scan products at checkout.
+* Checkout Payment methods ( card and cash )
 * Money system.
 * Global price system.
 * Notification system.
@@ -31,10 +32,10 @@ This template comes with features that allow the player(s) to run a store or som
 * Save and load system ✅
 * More components for easier setup ✅
 * Added third person template character to AI and Players ✅
+* Checkout Payment methods ✅
 <br>
 
 * Easy configuration system where everything is configurable at 1 place 🔧 ~ 50%
-* Checkout Payment methods 🔧 ~ 70%
 * AI Improvements 🔧
 
 
@@ -47,13 +48,10 @@ This template comes with features that allow the player(s) to run a store or som
 * Animations ❌
 
 # Next update
-### `v0.7`
-
-*  Checkout cash and card payment method
-
-*  Improvements and bugfixes to customer behavior tree.
 
 # Update history
+`v0.7` - 06. October 2025
+
 `v0.65` - 01. October 2025
 
 `v0.6` - 26. September 2025
