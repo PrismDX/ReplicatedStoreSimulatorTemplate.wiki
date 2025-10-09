@@ -51,6 +51,8 @@ This template comes with features that allow the player(s) to run a store or som
 # Next update
 
 # Update history
+`v0.71 Hotfix` - 10. October 2025
+
 `v0.7` - 06. October 2025
 
 `v0.65` - 01. October 2025
