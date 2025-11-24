@@ -1,5 +1,17 @@
 ![](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/blob/main/wiki/images/Home_1.jpg)
 
+# News
+
+I've been unable to update the template as frequently as i want to due to limited time.
+The updates will continue shortly, and hopefully i can get back to weekly updates!
+
+Thank you for understanding and happy developing!
+
+
+
+<br>
+
+> **P.S. I kindly ask for your time to give an honest review on Fab if you have purchased the asset. It will give me some feedback if people like the asset or not. I would really appreciate it! :)**
 
 # About
 This is a template for a store simulator packed with features and multiplayer support. The goal for this template is to give developers a good starting point when trying to make a store simulator. 
@@ -48,7 +60,6 @@ This template comes with features that allow the player(s) to run a store or som
 * Load game UI ❌
 * Animations ❌
 
-# Next update
 
 # Update history
 `v0.71 Hotfix` - 10. October 2025
