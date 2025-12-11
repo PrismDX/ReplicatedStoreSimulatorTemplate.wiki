@@ -51,12 +51,11 @@ This template comes with features that allow the player(s) to run a store or som
 * Easy configuration system where everything is configurable at 1 place 🔧 ~ 50%
 * AI Improvements 🔧
 * Store statistics 🔧
-
+* Upgrade System 🔧
 
 <br>
 
 * Employee AI ❌
-* Upgrade System ❌
 * Load game UI ❌
 * Animations ❌
 
