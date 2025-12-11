@@ -49,6 +49,7 @@ This template comes with features that allow the player(s) to run a store or som
 # Next update `v0.72`
 * Fixed an issue with checkout register where the pay button stays enabled after serving a customer
 * Statistics added
+* Upgrades system
 
 
 # Update history
