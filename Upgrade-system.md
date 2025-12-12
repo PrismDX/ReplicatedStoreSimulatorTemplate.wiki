@@ -1,6 +1,7 @@
 # How to use
 
 Add more upgrades in Enum_RSSTUpgrade.
+
 Add more upgrade types to Enum_RSSTUpgradeType.
 
 Then use DT_RSSTUpgrades to assign prices and requirements for each upgrade.
