@@ -50,7 +50,8 @@ This template comes with features that allow the player(s) to run a store or som
 * Fixed an issue with checkout register where the pay button stays enabled after serving a customer
 * Statistics
 * Upgrades system
-* Searchbar to price manager
+* Option to set upgrade requirement for each product
+* Searchbar to price manager working with partial search ( e.g. product name, product type or upgrade requirement )
 
 
 # Update history
