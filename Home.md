@@ -51,6 +51,7 @@ This template comes with features that allow the player(s) to run a store or som
 * Statistics
 * Upgrades system
 * Option to set upgrade requirement for each product
+* Updated shopping cart generation to only include unlocked products
 * Searchbar to price manager working with partial search ( e.g. product name, product type or upgrade requirement )
 
 
