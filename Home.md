@@ -5,7 +5,7 @@ This is a template for a store simulator packed with features and multiplayer su
 
 This template comes with features that allow the player(s) to run a store or something similar. The player will be able to order products, restock shelves as well as organize the product crates ordered. Player(s) will also be able to sell the products at the checkout counter by scanning the products after AI place a product on the counter. Selling products will give the store money which will allow the player(s) to spend it in different ways. 
 
-[Download RSST v0.71 Playable demo](https://drive.google.com/file/d/1wIpEDCZS1kPzTmONtvMvvyvH6diWvyb5/view)
+[Download RSST v0.72 Playable demo](https://drive.google.com/file/d/1295jHToibnDV8d1K9JcfXmoaiaDwf0Bh/view?usp=drive_link)
 
 # Features
 * Shelves for products and product crates.
