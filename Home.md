@@ -33,12 +33,12 @@ This template comes with features that allow the player(s) to run a store or som
 * More components for easier setup ✅
 * Added third person template character to AI and Players ✅
 * Checkout Payment methods ✅
+* Upgrade System ✅
+* Store statistics ✅
 <br>
 
-* Easy configuration system where everything is configurable at 1 place 🔧 ~ 50%
+* Easy configuration system where everything is configurable at 1 place 🔧
 * AI Improvements 🔧
-* Store statistics 🔧
-* Upgrade System 🔧
 
 <br>
 
@@ -46,16 +46,11 @@ This template comes with features that allow the player(s) to run a store or som
 * Load game UI ❌
 * Animations ❌
 
-# Next update `v0.72`
-* Fixed an issue with checkout register where the pay button stays enabled after serving a customer
-* Statistics
-* Upgrades system
-* Option to set upgrade requirement for each product
-* Updated shopping cart generation to only include unlocked products
-* Searchbar to price manager working with partial search ( e.g. product name, product type or upgrade requirement )
-
-
+# Next update
 # Update history
+
+`v0.72` - 12. Dec 2025
+
 `v0.71 Hotfix` - 10. October 2025
 
 `v0.7` - 06. October 2025
