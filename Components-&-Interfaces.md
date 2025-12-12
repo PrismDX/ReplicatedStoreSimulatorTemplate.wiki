@@ -21,3 +21,9 @@ This interface is used to call save and load on every blueprint that has this im
 
 # BPC_SaveManager
 This component is added to the GameMode to call Save and Load on every blueprint that has the BPI_SaveLoad interface implemented
+
+# BPC_RSSTStatistics
+This component is added to the GameState to enable usage of statistics
+
+# BPC_RSSTUpgrade
+This component is added to the GameState to enable purchasable upgrades.
