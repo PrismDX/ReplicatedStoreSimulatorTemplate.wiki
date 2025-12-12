@@ -23,6 +23,7 @@
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Upgrade-system) Upgrade System
 * [📖 How to use](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Upgrade-system#how-to-use)
 * [📖 Upgrade type : Expansion](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Upgrade-system#upgrade-type--expansion)
+* [📖 Upgrade type : Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Upgrade-system#upgrade-type--products)
 
 
 
