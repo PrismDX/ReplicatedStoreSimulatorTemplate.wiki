@@ -20,6 +20,11 @@
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Statistics-System) Statistics System
 * [📖 How to use](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Statistics-System#how-to-use)
 
+## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Upgrade-system) Upgrade System
+* [📖 How to use](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Upgrade-system#how-to-use)
+* [📖 Upgrade type : Expansion](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Upgrade-system#upgrade-type--expansion)
+
+
 
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Save-System) Save System
 * [📖 How to use](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Save-System#how-to-use)
