@@ -48,6 +48,13 @@ This template comes with features that allow the player(s) to run a store or som
 * Animations ❌
 
 # Next update
+
+ * Employee AI
+   - Cashier
+   - Restocking
+
+ 
+
 # Update history
 
 `v0.721` - 26. Dec 2025
