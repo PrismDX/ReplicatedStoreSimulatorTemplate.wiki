@@ -35,17 +35,19 @@ This template comes with features that allow the player(s) to run a store or som
 * Checkout Payment methods ✅
 * Upgrade System ✅
 * Store statistics ✅
+* Load game UI ✅
 <br>
 
 * Easy configuration system where everything is configurable at 1 place 🔧
 * AI Improvements 🔧
 * UI Improvements 🔧
+* Employee AI 🔧
 
 <br>
 
-* Employee AI ❌
-* Load game UI ❌
 * Animations ❌
+
+<br>
 
 # Next update
 
