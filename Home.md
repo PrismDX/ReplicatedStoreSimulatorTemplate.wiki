@@ -57,6 +57,8 @@ This template comes with features that allow the player(s) to run a store or som
    - Cashier
    - Restocking
 
+* Changes to the checkout blueprint to make it easier to use
+
  
 
 # Update history
