@@ -48,6 +48,7 @@ This template comes with features that allow the player(s) to run a store or som
 <br>
 
 * Animations ❌
+* Improved documentation ❌
 
 <br>
 
