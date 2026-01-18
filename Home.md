@@ -58,13 +58,19 @@ This template comes with features that allow the player(s) to run a store or som
    - Cashier
    - Restocking
    - Stat system to increase employee efficiency
- * UI
+ 
+* UI
    - business manager navigation button moved
    - Added icons to navigation buttons
    - Animated navigation menu with the option to make it smaller to only show icons with a click of a button ( default show icons and labels ).
    - UI to hire employees aswell changing their allocated work
 
+
 * Changes to the checkout blueprint to make it easier to use
+
+
+* Bugs
+  - Fixed a bug where customers tries to grab product from an empty shelf if bResetEmptyShelf is disabled in product slot
 
  
 
