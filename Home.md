@@ -71,7 +71,7 @@ This template comes with features that allow the player(s) to run a store or som
 
 * Bugs
   - Fixed a bug where customers tries to grab product from an empty shelf if bResetEmptyShelf is disabled in product slot
-
+  - Fixed a bug where product slot calulation breaks when adding a new product to the slot if bResetShelf is disabled.
  
 
 # Update history
