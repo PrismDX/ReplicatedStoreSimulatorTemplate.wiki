@@ -40,10 +40,10 @@ This template comes with features that allow the player(s) to run a store or som
 
 * Easy configuration system where everything is configurable at 1 place 🔧
 * AI Improvements 🔧
-* UI Improvements 🔧
-* Employee AI 🔧
+* UI Improvements ✅
+* Employee AI ✅
    - Cashier ✅
-   - Restocking 🔧
+   - Restocking ✅
 
 <br>
 
@@ -52,7 +52,7 @@ This template comes with features that allow the player(s) to run a store or som
 
 <br>
 
-# Next update
+# Next update ( within a few days `21.01`)
 
  * Employee AI
    - Cashier
