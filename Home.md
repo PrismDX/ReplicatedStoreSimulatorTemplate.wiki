@@ -54,6 +54,9 @@ This template comes with features that allow the player(s) to run a store or som
 
 # Next update ( within a few days `21.01`)
 
+[RSST v0.8 video preview](https://www.youtube.com/watch?v=qWh51zsVTVk)
+
+
  * Employee AI
    - Cashier
    - Restocking
