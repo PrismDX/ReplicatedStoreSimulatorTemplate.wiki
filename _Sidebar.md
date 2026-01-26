@@ -37,6 +37,9 @@
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI) AI
 * [📘 BP_NPC_Customer](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI#bp_npc_customer)
 * [📘 BP_CustomerSpawner](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI#bp_customerspawner)
+* [📘 BP_NPC_Employee](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI#bp_npc_employee)
+* [📘 BP_EmployeeRestingLocation](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI#bp_employeerestinglocation)
+
 
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables) Data Tables
 * [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables#dt_products)
@@ -51,6 +54,7 @@
 * [📘 BPC_BuildingManager](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bpc_buildingmanager)
 * [📘 BPI_SaveLoad](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bpi_saveload)
 * [📘 BPC_SaveManager](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bpc_savemanager)
+* [📘 BPC_Employee](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bpc_employee)
 
 
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Enumerators-&-Structures) Structures & Enumerators
