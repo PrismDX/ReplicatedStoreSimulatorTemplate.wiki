@@ -27,3 +27,7 @@ This component is added to the GameState to enable usage of statistics
 
 # BPC_RSSTUpgrade
 This component is added to the GameState to enable purchasable upgrades.
+
+# BPC_Employee
+This component is needed for the employee to set their idle state aswell as needed restocking values. This component also holds the employee stats which is also found in the RSST gamestate component
+
