@@ -5,7 +5,7 @@ This is a template for a store simulator packed with features and multiplayer su
 
 This template comes with features that allow the player(s) to run a store or something similar. The player will be able to order products, restock shelves as well as organize the product crates ordered. Player(s) will also be able to sell the products at the checkout counter by scanning the products after AI place a product on the counter. Selling products will give the store money which will allow the player(s) to spend it in different ways. 
 
-[Download RSST v0.721 Playable demo](https://drive.google.com/file/d/1vu5MgcskAn_lOHs8yO7C0KYPLHYfXGUF/view?usp=drive_link)
+[Download RSST v0.8 Playable demo](https://drive.google.com/file/d/1JTsu7ykHt5AvNQ8IIfFAt-wZHohV5a5r/view?usp=sharing)
 
 # Features
 * Shelves for products and product crates.
@@ -52,35 +52,11 @@ This template comes with features that allow the player(s) to run a store or som
 
 <br>
 
-# Next update ( within a few days `21.01`)
-
-[RSST v0.8 video preview](https://www.youtube.com/watch?v=qWh51zsVTVk)
-
-
- * Employee AI
-   - Cashier
-   - Restocking
-   - Stat system to increase employee efficiency
- 
-* UI
-   - business manager navigation button moved
-   - Added icons to navigation buttons
-   - Animated navigation menu with the option to make it smaller to only show icons with a click of a button ( default show icons and labels ).
-   - UI to hire employees aswell changing their allocated work
-
-
-* Changes to the checkout blueprint to make it easier to use
-
-
-* Bugs
-  - Fixed a bug where customers tries to grab product from an empty shelf if bResetEmptyShelf is disabled in product slot
-  - Fixed a bug where product slot calulation breaks when adding a new product to the slot if bResetShelf is disabled.
-  - Fixed an issue with saving and loading storage shelves when multiple shelves are present.
-
-
- 
+# Next update
 
 # Update history
+
+`v0.8` - 26. Jan 2026
 
 `v0.721` - 26. Dec 2025
 
