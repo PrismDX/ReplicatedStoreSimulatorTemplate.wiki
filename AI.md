@@ -3,3 +3,9 @@
 
 # BP_CustomerSpawner
 The Gamemode spawns customers at these locations as long as max customers is not reached and they leave at a random one, You can place multiple of these in your world. Max customers is configurable in data asset GameConfig found in the config folder.
+
+# BP_NPC_Employee
+ This is the blueprint for the Employee AI. They also require the BP_EmployeeRestingLocation to spawn.
+
+# BP_EmployeeRestingLocation 
+ This is used to spawn the employees and give them a resting location. You will need to have as many of this blueprint placed in the world as the count of employees for them to spawn. They will rest at this location when they have no work to do.
