@@ -15,7 +15,8 @@ This template comes with features that allow the player(s) to run a store or som
 * Money system.
 * Global price system.
 * Notification system.
-* AI Customers.
+* AI ( NPC ) Employees
+* AI ( NPC ) Customers.
 * UI to order product crates and manage your business / products.
 * Multiplayer.
 * Build your own store with the included build system.
