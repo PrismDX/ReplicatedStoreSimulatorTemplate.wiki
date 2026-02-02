@@ -37,14 +37,15 @@ This template comes with features that allow the player(s) to run a store or som
 * Upgrade System ✅
 * Store statistics ✅
 * Load game UI ✅
-<br>
-
-* Easy configuration system where everything is configurable at 1 place 🔧
-* AI Improvements 🔧
 * UI Improvements ✅
 * Employee AI ✅
    - Cashier ✅
    - Restocking ✅
+<br>
+
+* Easy configuration system where everything is configurable at 1 place 🔧
+* AI Improvements 🔧
+
 
 <br>
 
