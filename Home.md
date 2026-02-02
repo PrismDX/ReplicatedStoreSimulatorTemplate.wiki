@@ -43,7 +43,7 @@ This template comes with features that allow the player(s) to run a store or som
    - Restocking ✅
 <br>
 
-* Easy configuration system where everything is configurable at 1 place 🔧
+* Easy configuration 🔧
 * AI Improvements 🔧
 
 
