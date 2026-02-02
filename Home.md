@@ -55,6 +55,13 @@ This template comes with features that allow the player(s) to run a store or som
 
 # Next update
 
+* Product shelf
+   - Animation for placing and removing products.
+
+* BuildSystem
+   - Smooth rotation
+   - Smooth snapping
+
 # Update history
 
 `v0.8` - 26. Jan 2026
