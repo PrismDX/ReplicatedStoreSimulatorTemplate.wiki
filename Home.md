@@ -63,6 +63,10 @@ This template comes with features that allow the player(s) to run a store or som
    - Smooth rotation
    - Smooth snapping
 
+# Known issues
+
+ * Changing employee task to checkout during restock cycle breaks the employee.
+
 # Update history
 
 `v0.8` - 26. Jan 2026
