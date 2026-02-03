@@ -63,9 +63,13 @@ This template comes with features that allow the player(s) to run a store or som
    - Smooth rotation
    - Smooth snapping
 
+* Bugs
+  - Fixed an issue where changing employee task to checkout during restock cycle causes unintended behavior.
+
+
 # Known issues
 
- * Changing employee task to checkout during restock cycle breaks the employee.
+ * Changing employee task to checkout during restock cycle breaks the employee.  `Fixed`
 
 # Update history
 
