@@ -61,6 +61,7 @@ This template comes with features that allow the player(s) to run a store or som
 
 * Build System
    - Smooth rotation
+   - Rotation is saved from previous placement
    - Smooth snapping
    - Added configurable particle spawning when you start building or build/sell something.
 
