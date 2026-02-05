@@ -65,6 +65,8 @@ This template comes with features that allow the player(s) to run a store or som
    - Smooth snapping
    - Added configurable particle spawning when you start building or build/sell something.
 
+* Notification widget
+  - Removed canvas from widget. 
 
 * Bugs
   - Fixed an issue where changing employee task to checkout during restock cycle causes unintended behavior.
