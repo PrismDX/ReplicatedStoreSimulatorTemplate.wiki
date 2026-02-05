@@ -45,11 +45,11 @@ This template comes with features that allow the player(s) to run a store or som
 
 * Easy configuration 🔧
 * AI Improvements 🔧
+* Animations 🔧
 
 
 <br>
 
-* Animations ❌
 * Improved documentation ❌
 
 <br>
