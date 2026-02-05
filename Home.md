@@ -67,12 +67,13 @@ This template comes with features that allow the player(s) to run a store or som
 
 * Bugs
   - Fixed an issue where changing employee task to checkout during restock cycle causes unintended behavior.
+  - Fixed an issue with client shelf visual when changing product with bResetShelf disabled. 
 
 
 # Known issues
 
  * Changing employee task to checkout during restock cycle breaks the employee.  `Fixed`
- * An issue with client shelf visual when changing product with bResetShelf disabled.
+ * An issue with client shelf visual when changing product with bResetShelf disabled. `Fixed`
 
 # Update history
 
