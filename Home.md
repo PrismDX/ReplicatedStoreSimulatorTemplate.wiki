@@ -56,29 +56,11 @@ This template comes with features that allow the player(s) to run a store or som
 
 # Next update
 
-* Product shelf
-   - Animation for placing and removing products.
-
-* Build System
-   - Smooth rotation
-   - Rotation is saved from previous placement
-   - Smooth snapping
-   - Added configurable particle spawning when you start building or build/sell something.
-
-* Notification widget
-  - Removed canvas from widget. 
-
-* Bugs
-  - Fixed an issue where changing employee task to checkout during restock cycle causes unintended behavior.
-  - Fixed an issue with client shelf visual when changing product with bResetShelf disabled. 
-
-
 # Known issues
 
- * Changing employee task to checkout during restock cycle breaks the employee.  `Fixed`
- * An issue with client shelf visual when changing product with bResetShelf disabled. `Fixed`
-
 # Update history
+
+`v0.85` - 05. Feb 2026
 
 `v0.8` - 26. Jan 2026
 
