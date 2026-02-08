@@ -47,7 +47,7 @@
 
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces) Components & Interfaces
 * [📘 BPI_InteractionInterface](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bpi_interactioninterface)
-* [📘 BP_ProductCharacterComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bp_productcharactercomponent)
+* [📘 BPC_RSSTCharacter](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bp_productcharactercomponent)
 * [📘 BP_ShelfComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bp_shelfcomponent)
 * [📘 BP_CustomerComponent](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bp_customercomponent)
 * [📘 BPC_DynamicTagReplicator](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Components-&-Interfaces#bpc_dynamictagreplicator)
