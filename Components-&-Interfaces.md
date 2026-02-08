@@ -1,4 +1,4 @@
-# BP_ProductCharacterComponent
+# BPC_RSSTCharacter
 This component handles most of the interaction replication and inputs such as Pick up/drop product crate and add/remove from shelf..
 
 # BPI_InteractionInterface
