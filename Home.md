@@ -57,7 +57,7 @@ This template comes with features that allow the player(s) to run a store or som
 # Next update
 
 # Known issues
-
+ `BP_EmployeeRestingLocation` was found in the customer directory.  `Fixed`
 # Update history
 
 `v0.85` - 05. Feb 2026
