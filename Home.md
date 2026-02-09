@@ -56,8 +56,23 @@ This template comes with features that allow the player(s) to run a store or som
 
 # Next update
 
-# Known issues
- `BP_EmployeeRestingLocation` was found in the customer directory.  `Fixed`
+* Product crate
+  - First iteration of animated product crate.
+  - Open and close.
+  - New product crate model ( skeletal mesh ).
+
+
+* Character component
+  - New inputs to use the product crate.
+
+
+
+* Issues
+  - `BP_EmployeeRestingLocation` has been moved to the correct directory.
+  - Wooden lantern typo in DT_Products has been corrected.
+
+
+
 # Update history
 
 `v0.85` - 05. Feb 2026
