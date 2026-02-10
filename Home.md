@@ -60,12 +60,16 @@ This template comes with features that allow the player(s) to run a store or som
   - First iteration of animated product crate.
   - Open and close.
   - New product crate model ( skeletal mesh ).
+  - Added BP_ProductDisplay to display products dynamically inside crate.
 
 
 * Character component
   - New inputs to use the product crate.
 
-
+* BP_ProductDisplay
+  - Blueprint to display easily display products wherever we want it.
+  - Auto product scaling depending on product count and bounds. 
+  - Will be used in product slot in the future.
 
 * Issues
   - `BP_EmployeeRestingLocation` has been moved to the correct directory.
