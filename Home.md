@@ -55,6 +55,7 @@ This template comes with features that allow the player(s) to run a store or som
 <br>
 
 # Next update
+[RSST v0.9 preview](https://www.youtube.com/watch?v=nNMMWPPWhXY)
 
 * Product crate
   - First iteration of animated product crate.
