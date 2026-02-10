@@ -70,6 +70,7 @@ This template comes with features that allow the player(s) to run a store or som
   - Blueprint to display easily display products wherever we want it.
   - Auto product scaling depending on product count and bounds. 
   - Will be used in product slot in the future.
+  - The ability to preview products in editor without running the game.
 
 * Issues
   - `BP_EmployeeRestingLocation` has been moved to the correct directory.
