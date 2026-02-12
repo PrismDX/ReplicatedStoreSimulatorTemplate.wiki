@@ -57,27 +57,43 @@ This template comes with features that allow the player(s) to run a store or som
 # Next update
 [RSST v0.9 preview - ( Youtube )](https://www.youtube.com/watch?v=nNMMWPPWhXY)
 
-* Product crate
-  - First iteration of animated product crate.
-  - Open and close.
-  - New product crate model ( skeletal mesh ).
-  - Added BP_ProductDisplay to display products dynamically inside crate.
+<br>
 
 
-* Character component
-  - New inputs to use the product crate.
+> BP_ProductDisplay
+  * Blueprint to display easily display products wherever we want it.
+  * Auto product scaling depending on product count and bounds. 
+  * The ability to preview products in editor without running the game.
+  * Fully automatic calculations and settings to configure how the products should be displayed.
+  
 
-* BP_ProductDisplay
-  - Blueprint to display easily display products wherever we want it.
-  - Auto product scaling depending on product count and bounds. 
-  - Will be used in product slot in the future.
-  - The ability to preview products in editor without running the game.
-
-* Issues
-  - `BP_EmployeeRestingLocation` has been moved to the correct directory.
-  - Wooden lantern typo in DT_Products has been corrected.
+* Space calculation now has 3 configurable different modes.
+    - `Default`- The old space calculation using mesh bounds. **`Recommended for product shelf`**
+    - `bUseMaxCapacityScaling` - This will scale the products down to make sure the display has enough space for MaxCapacity found in product info. **`Recommended for product crate`**
+    - `bDynamicScaling` - This will give you almost unlimited space in the display slot only limited by how small the products can scale. This will automatically scale down products when needed.
 
 
+***
+
+> Product crate
+  * First iteration of animated product crate.
+  * Open and close.
+  * New product crate model ( skeletal mesh ).
+  * Added BP_ProductDisplay to display products dynamically inside crate.
+
+
+***
+
+> BP_ProductSlot
+  - Product slot rework to use the new BP_ProductDisplay.
+
+
+***
+
+> Character component
+  * New inputs to use the product crate.
+
+<br>
 
 # Update history
 
