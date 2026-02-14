@@ -59,7 +59,7 @@ This template comes with features that allow the player(s) to run a store or som
 
 <br>
 
-
+***
 > BP_ProductDisplay
   * Blueprint to display easily display products wherever we want it.
   * Auto product scaling depending on product count and bounds. 
@@ -92,6 +92,10 @@ This template comes with features that allow the player(s) to run a store or som
 
 > Character component
   * New inputs to use the product crate.
+
+***
+> Build manager
+  * Implemented the ability to move built actors.
 
 <br>
 
