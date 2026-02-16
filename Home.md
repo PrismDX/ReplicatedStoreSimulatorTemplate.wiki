@@ -99,6 +99,12 @@ This template comes with features that allow the player(s) to run a store or som
 ***
 > Build manager
   * Implemented the ability to move built actors.
+  * Improved placement validation for more complex models.
+
+***
+> Misc
+  * Added new checkout counter model.
+
 
 <br>
 
