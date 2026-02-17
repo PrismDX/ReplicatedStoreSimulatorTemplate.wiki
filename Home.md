@@ -101,6 +101,11 @@ This template comes with features that allow the player(s) to run a store or som
   * Implemented the ability to move built actors.
   * Improved placement validation for more complex models.
   * Added a new interface called BPI_Buildconditions used to prevent selling / moving object under certain conditions e.g. Product shelves with products cannot be sold, and checkouts with customers in queue cannot be moved or sold.
+
+***
+> UI
+  * Fixed an issue when pressing TAB to close the manage business windows would select a focusable widget instead of closing the window.
+
 ***
 > Misc
   * Added new checkout counter model.
