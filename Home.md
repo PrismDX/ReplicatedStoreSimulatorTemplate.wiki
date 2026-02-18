@@ -105,7 +105,7 @@ This template comes with features that allow the player(s) to run a store or som
 ***
 > MBP_Checkout
   * Checkout rework.
-  * Added POS Terminal ( Card Payment ).
+  * Added Card Terminal ( for Card Payments ).
 
 ***
 > UI
