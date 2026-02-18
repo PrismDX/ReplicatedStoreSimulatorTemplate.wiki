@@ -103,6 +103,11 @@ This template comes with features that allow the player(s) to run a store or som
   * Added a new interface called BPI_Buildconditions used to prevent selling / moving object under certain conditions e.g. Product shelves with products cannot be sold, and checkouts with customers in queue cannot be moved or sold.
 
 ***
+> MBP_Checkout
+  * Checkout rework.
+  * Added POS Terminal ( Card Payment ).
+
+***
 > UI
   * Fixed an issue when pressing TAB to close the manage business windows would select a focusable widget instead of closing the window.
   * Fixed an issue where the Money widget would display 2x dollar signs due to the construction script appending one.
