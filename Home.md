@@ -112,10 +112,12 @@ This template comes with features that allow the player(s) to run a store or som
   * Fixed an issue when pressing TAB to close the manage business windows would select a focusable widget instead of closing the window.
   * Fixed an issue where the Money widget would display 2x dollar signs due to the construction script appending one.
   * Fixed an issue where storage was displaying incorrect product value.
+  * Added base price to the price changer.
 
 ***
 > Misc
   * Added new checkout counter model.
+  * Added client interaction to the interaction interface.
 
 
 <br>
