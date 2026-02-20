@@ -90,6 +90,14 @@ This template comes with features that allow the player(s) to run a store or som
 > BP_ProductSlot
   - Product slot rework to use the new BP_ProductDisplay.
 
+***
+
+> Upgrade system
+  - Added upgrade description to the structure.
+  - Added upgrade value to the structure.
+  - Added a new blueprint interface ( BPI_UpgradeListener ) which will allow you to easily implement custom logic on a actor when a upgrade is loaded / purchased.
+
+
 
 ***
 
@@ -106,6 +114,7 @@ This template comes with features that allow the player(s) to run a store or som
 > MBP_Checkout
   * Checkout rework.
   * Added Card Terminal ( for Card Payments ).
+  * Added the option to use cameras during checkout, can be toggeled in the gameconfig.
 
 ***
 > UI
@@ -118,6 +127,7 @@ This template comes with features that allow the player(s) to run a store or som
 > Misc
   * Added new checkout counter model.
   * Added client interaction to the interaction interface.
+  * Added a new blueprint interface that lets you highlight actors when looking at them ( using material overlay ).
 
 
 <br>
