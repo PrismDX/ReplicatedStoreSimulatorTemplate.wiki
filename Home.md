@@ -134,6 +134,8 @@ This template comes with features that allow the player(s) to run a store or som
 
 # Update history
 
+`v0.9` - 22. Feb 2026
+
 `v0.86 - Hotfix` - 10. Feb 2026
 
 `v0.85` - 05. Feb 2026
