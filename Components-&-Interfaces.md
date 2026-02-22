@@ -31,3 +31,14 @@ This component is added to the GameState to enable purchasable upgrades.
 # BPC_Employee
 This component is needed for the employee to set their idle state aswell as needed restocking values. This component also holds the employee stats which is also found in the RSST gamestate component
 
+# BPI_Buildconditions
+ This interface has been added to prevent moving / selling when certain conditions are not met. e.g. you will not be able to sell a productshelf if it has products in it.
+
+# BPI_HighlightComponent
+ This will display a outline when looking at the actor.
+
+ Adding this interface to a actor will highlight it when you are looking at it as long as the conditions implemented are met. This will allow us to easily show interactables and we can use the condition to chose when to highlight. E.g. Must be in build mode to be highlighted.
+
+# BPI_UpgradeListener 
+
+This will call the upgrade events on the actor its implemented in. This will allow us to do custom logic when a certain upgrade is purchased or loaded. 
