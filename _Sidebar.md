@@ -4,7 +4,8 @@
 * [🔧 Configuration](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/2.-Configuration)
 * [❔ FAQ : General](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/FAQ-:-General)
 
-## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate) Shelf & Product crate
+## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate) Shelf & Product crate+
+* [📘 BP_ProductDisplay](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productdisplay)
 * [📘 BP_ProductSlot](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productslot)
 * [📘 MBP_ProductShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#mbp_productshelf)
 * [📘 BP_ProductCrateShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#bp_productcrateshelf)
