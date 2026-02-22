@@ -1,8 +1,27 @@
+# BP_ProductDisplay
+ This is a new blueprint that is used to display products using the product info wherever we want.
+ This has the same functionallty as the old product slot, with some few additions.
+
+Select the product you want to display with the product index, the product info is taken from the DT_Products data table.
+Change the amount of products with the product count.
+
+Display options also support stuff like use spacing for product and random rotation.
+
+- Space calculation now has 3 configurable different modes.
+    
+    - `Default`- The old space calculation using mesh bounds. This is enabled if `bUseMaxCapacityScaling` and `bDynamicScaling` is disabled.
+    - `bUseMaxCapacityScaling` - This will scale the products down to make sure the display has enough space for MaxCapacity found in product info. 
+    - `bDynamicScaling` - This will give you almost unlimited space in the display slot only limited by how small the products can scale. This will automatically scale down products when needed.
+
+
+
 # BP_ProductSlot
 
 This blueprint is a shelf slot and is meant to be used multiple times. (Actor tick is disabled by default and gets enabled when needed (Interpolation)).
 
 It uses instanced static mesh so it can support alot of "products" in the shelf also allowing to have many shelves active without unnecessary drawcalls.
+
+This has been updated to use the new BP_ProductDisplay. But the functionallity remains similar. 
 
 I recommend that you create a blueprint that will act as a shelf (static mesh) with 1 or more product slots ( and price tags if you want that ).  See [📘 MBP_ProductShelf](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Shelf-&-Product-crate#mbp_productshelf)
 
@@ -84,6 +103,11 @@ Products added to a shelf is also assigned random rotation depending on the Rota
 
 # BP_ProductCrate
 This blueprint is the product crate that the player is holding which contains product info and product count. This is used to put products in the product shelf aswell as remove them and add it to the product crate.
+
+Update:
+
+This has been updated to use the new BP_ProductDisplay. But the functionallity remains similar. 
+
 
 #
 **Variables:**
