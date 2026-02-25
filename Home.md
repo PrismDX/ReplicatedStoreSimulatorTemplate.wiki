@@ -58,76 +58,25 @@ This template comes with features that allow the player(s) to run a store or som
 <br>
 
 # Next update
-[RSST v0.9 preview - ( Youtube )](https://www.youtube.com/watch?v=nNMMWPPWhXY)
 
 <br>
 
-***
-> BP_ProductDisplay
-  * Blueprint to display easily display products wherever we want it.
-  * Auto product scaling depending on product count and bounds. 
-  * The ability to preview products in editor without running the game.
-  * Fully automatic calculations and settings to configure how the products should be displayed.
-  
+ >  Customers
 
-* Space calculation now has 3 configurable different modes.
-    - `Default`- The old space calculation using mesh bounds. **`Recommended for product shelf`**
-    - `bUseMaxCapacityScaling` - This will scale the products down to make sure the display has enough space for MaxCapacity found in product info. **`Recommended for product crate`**
-    - `bDynamicScaling` - This will give you almost unlimited space in the display slot only limited by how small the products can scale. This will automatically scale down products when needed.
+  Customers will now enter the store before starting to look for products, If they cannot find the product they are looking for (config amount ) of times they will ignore that product and move on to the next. This prevents the customer of permanently walking around.
 
+Added a check for customers to see if a product is to expensive for them.
 
-***
+ >  Save System
 
-> Product crate
-  * First iteration of animated product crate.
-  * Open and close.
-  * New product crate model ( skeletal mesh ).
-  * Added BP_ProductDisplay to display products dynamically inside crate.
-
-
-***
-
-> BP_ProductSlot
-  - Product slot rework to use the new BP_ProductDisplay.
-
-***
-
-> Upgrade system
-  - Added upgrade description to the structure.
-  - Added upgrade value to the structure.
-  - Added a new blueprint interface ( BPI_UpgradeListener ) which will allow you to easily implement custom logic on a actor when a upgrade is loaded / purchased.
+ Auto saving has been added. (Config option)
 
 
 
-***
 
-> Character component
-  * New inputs to use the product crate.
+ >  Bugs
 
-***
-> Build manager
-  * Implemented the ability to move built actors.
-  * Improved placement validation for more complex models.
-  * Added a new interface called BPI_Buildconditions used to prevent selling / moving object under certain conditions e.g. Product shelves with products cannot be sold, and checkouts with customers in queue cannot be moved or sold.
-
-***
-> MBP_Checkout
-  * Checkout rework.
-  * Added Card Terminal ( for Card Payments ).
-  * Added the option to use cameras during checkout, can be toggeled in the gameconfig.
-
-***
-> UI
-  * Fixed an issue when pressing TAB to close the manage business windows would select a focusable widget instead of closing the window.
-  * Fixed an issue where the Money widget would display 2x dollar signs due to the construction script appending one.
-  * Fixed an issue where storage was displaying incorrect product value.
-  * Added base price to the price changer.
-
-***
-> Misc
-  * Added new checkout counter model.
-  * Added client interaction to the interaction interface.
-  * Added a new blueprint interface that lets you highlight actors when looking at them ( using material overlay ).
+  Fix for unintended behavior on different engine versions.
 
 
 <br>
