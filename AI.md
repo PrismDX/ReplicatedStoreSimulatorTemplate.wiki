@@ -13,3 +13,6 @@ Employee names are randomly selected from DT_FirstName and DT_LastName, so you'l
 
 # BP_EmployeeRestingLocation 
  This is used to spawn the employees and give them a resting location. You will need to have as many of this blueprint placed in the world as the count of employees for them to spawn. They will rest at this location when they have no work to do.
+
+# BP_StoreBounds
+ Use this to let customers go inside your store and wander within its bounds. Simply just drag it into the world and scale it to fit your interior!
