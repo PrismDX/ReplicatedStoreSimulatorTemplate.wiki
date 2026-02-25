@@ -40,7 +40,7 @@
 * [📘 BP_CustomerSpawner](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI#bp_customerspawner)
 * [📘 BP_NPC_Employee](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI#bp_npc_employee)
 * [📘 BP_EmployeeRestingLocation](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI#bp_employeerestinglocation)
-
+* [📘 BP_StoreBounds](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/AI#bp_storebounds)
 
 ## [🔗](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables) Data Tables
 * [📝 DT_Products](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/wiki/Data-Tables#dt_products)
