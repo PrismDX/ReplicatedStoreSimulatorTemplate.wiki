@@ -69,6 +69,13 @@ This template comes with features that allow the player(s) to run a store or som
 
  - Customer Max Products and Customer Max Product Count to control how many products they can buy.
 
+ > Card terminal
+
+ - Keypad improvements.
+
+ > UI
+ - Fixed an issue where storage would display empty product crate in the storage UI if it was placed in a storage shelf.
+
 
 <br>
 
