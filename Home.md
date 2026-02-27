@@ -57,40 +57,17 @@ This template comes with features that allow the player(s) to run a store or som
 
 <br>
 
-# Next update
+# Next update v0.92
 
 <br>
 
- >  BP_StoreBounds
-
-- This actor is to specify where the inside the store is. Just scale it to the store interior, and the customers will go there to enter and stay the blueprint bounds when looking for the products, except when entering/leaving the store.
-
  >  Customers
 
- - Customers will now enter the store before starting to look for products, If they cannot find the product they are looking for (config amount ) of times they will ignore that product and move on to the next. This prevents the customer of permanently walking around.
+ - Full rewrite of some tasks to improve the customer execution flow.
 
-- Customer now checks the sale price before buying, Then deciding if its too expensive to buy.
+ > Game config
 
-- Customers now stores the current price after checking if its too expensive. This will be used at checkout to prevent the players to change price while the customers are walking to the checkout.
-
- >  Save System
-
-- Auto saving has been added. (Config option)
-- Auto save frequency is configurable in game config.
-
- >  Product crate
-
-- Added all the display options to control the product display.
-- Added box collision to the actor to have proper collision when being scaled.
-- Adding new product crate is now very easy, just by creating a child of BP ProductCrate. ( Scale the crate for more or less space ).
-- Added Attachment transform to be able to tweak how the crate is held relative to the camera. ( configurable per crate ) 
-
-
-
- >  Bugs
-
- - Fix for unintended behavior and invisible products on different engine versions.
- - Fixed the Starting money config option to applying correctly.
+ - Customer Max Products and Customer Max Product Count to control how many products they can buy.
 
 
 <br>
