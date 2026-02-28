@@ -82,6 +82,8 @@ This template comes with features that allow the player(s) to run a store or som
  > Product shelf
  - Fixed an issue on clients after loading the product shelves from save.
 
+ > Price tags
+ - Pricetag are now widgets and rendered with cache and manual updates)
 
 
 <br>
