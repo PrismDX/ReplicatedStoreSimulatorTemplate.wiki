@@ -86,6 +86,8 @@ This template comes with features that allow the player(s) to run a store or som
 
  > Price tags
  - Pricetag are now widgets and rendered with cache and manual updates)
+ 
+<img width="497" height="209" alt="image" src="https://github.com/user-attachments/assets/587b14b5-427e-4486-8731-f20c39c8bbb3" />
 
 
 <br>
