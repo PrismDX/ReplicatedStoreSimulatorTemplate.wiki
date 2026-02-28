@@ -52,7 +52,9 @@ This template comes with features that allow the player(s) to run a store or som
 
 
 <br>
+
 * Combine widgets to make it easier / tidier to edit / use❌
+
 * Improved documentation ❌
 
 <br>
