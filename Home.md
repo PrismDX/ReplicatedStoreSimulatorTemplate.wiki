@@ -7,7 +7,7 @@ This template comes with features that allow the player(s) to run a store or som
 
 [Join Discord server](https://discord.com/invite/uhQsw5GtTJ)
 
-[Download RSST v0.91 Playable demo](https://drive.google.com/file/d/1fsAGElbpn9FfeZLMpQqfcKLChGHil_11/view)
+[Download RSST v0.92 Playable demo](https://drive.google.com/file/d/1E7KTnS7t_Y2lalSAUE4sKbps4HCro-3Z/view?usp=drive_link)
 
 
 # Features
