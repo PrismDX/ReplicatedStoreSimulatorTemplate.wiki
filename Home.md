@@ -76,6 +76,13 @@ This template comes with features that allow the player(s) to run a store or som
  > UI
  - Fixed an issue where storage would display empty product crate in the storage UI if it was placed in a storage shelf.
 
+ > Storage shelf
+ - Fixed client attachment desync
+
+ > Product shelf
+ - Fixed an issue on clients after loading the product shelves from save.
+
+
 
 <br>
 
