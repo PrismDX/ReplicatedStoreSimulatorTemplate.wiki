@@ -59,7 +59,7 @@ This template comes with features that allow the player(s) to run a store or som
 
 <br>
 
-# Next update v0.92 ( delayed )
+# Next update v0.92
 
 <br>
 
@@ -96,7 +96,7 @@ This template comes with features that allow the player(s) to run a store or som
 
 # Update history
 
-`v0.92` - 28. Feb 2026
+`v0.92` - 01. Mar 2026
 
 `v0.91HF` - 26. Feb 2026
 
