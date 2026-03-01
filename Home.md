@@ -83,6 +83,7 @@ This template comes with features that allow the player(s) to run a store or som
 
  > Product shelf
  - Fixed an issue on clients after loading the product shelves from save.
+ - Fixed an issue that prevented the shelfcomponent updating its product indexes causing the AI to get stuck in some cases.
 
  > Price tags
  - Pricetag are now widgets and rendered with cache and manual updates)
