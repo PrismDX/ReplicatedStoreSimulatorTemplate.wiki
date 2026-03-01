@@ -74,6 +74,7 @@ This template comes with features that allow the player(s) to run a store or som
  > Card terminal
 
  - Keypad improvements.
+ - Fixed client interaction by changing the click event to on released on the Enter button
 
  > UI
  - Fixed an issue where storage would display empty product crate in the storage UI if it was placed in a storage shelf.
