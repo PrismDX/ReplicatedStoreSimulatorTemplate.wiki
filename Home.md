@@ -1,6 +1,6 @@
 ![](https://github.com/PrismDX/ReplicatedStoreSimulatorTemplate/blob/main/wiki/images/Home_1.jpg)
 
-### **The documentation is currently being reworked and greatly improved. [Link here [ Work in progress ] ](https://prismdx.gitbook.io/rsst).**
+## **The documentation is currently being reworked and greatly improved. [Link here [ Work in progress ] ](https://prismdx.gitbook.io/rsst).**
 
 # About
 This is a template for a store simulator packed with features and multiplayer support. The goal for this template is to give developers a good starting point when trying to make a store simulator. 
