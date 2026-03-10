@@ -61,37 +61,11 @@ This template comes with features that allow the player(s) to run a store or som
 
 <br>
 
-# Next update v0.92
+# Next update
 
 <br>
 
- >  Customers
-
- - Full rewrite of some tasks to improve the customer execution flow.
-
- > Game config
-
- - Customer Max Products and Customer Max Product Count to control how many products they can buy.
-
- > Card terminal
-
- - Keypad improvements.
- - Fixed client interaction by changing the click event to on released on the Enter button
-
- > UI
- - Fixed an issue where storage would display empty product crate in the storage UI if it was placed in a storage shelf.
-
- > Storage shelf
- - Fixed client attachment desync
-
- > Product shelf
- - Fixed an issue on clients after loading the product shelves from save.
- - Fixed an issue that prevented the shelfcomponent updating its product indexes causing the AI to get stuck in some cases.
-
- > Price tags
- - Pricetag are now widgets and rendered with cache and manual updates)
- 
-<img width="497" height="209" alt="image" src="https://github.com/user-attachments/assets/587b14b5-427e-4486-8731-f20c39c8bbb3" />
+https://prismdx.gitbook.io/rsst/next-update
 
 
 <br>
